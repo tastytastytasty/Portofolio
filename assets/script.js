@@ -177,6 +177,12 @@ const translations = {
     certificate_title: "Sertifikat",
     projects_title: "Projek",
     projects_filter_live_demo: "Live Demo saja",
+    projects_Pembukuan_durasi: "1 bulan 2 minggu",
+    projects_Pembukuan_peran: "Frontend & Backend Developer (Tim 2 Orang)",
+    projects_Pembukuan_alasan:
+      "Proyek ini dikembangkan bersama satu rekan sebagai upaya untuk meningkatkan keterampilan dalam pengembangan aplikasi web, khususnya dalam mengimplementasikan operasi CRUD, pengelolaan database, serta membangun alur sistem yang saling terintegrasi. Ide proyek ini berangkat dari kebutuhan untuk mengelola dan mencatat pengeluaran selama perjalanan sopir truk agar lebih terstruktur dan mudah dipantau. Dalam prosesnya, kami ingin membuat sistem yang dapat membantu pengguna mencatat setiap pengeluaran secara terperinci, mulai dari biaya operasional hingga berbagai ongkos tambahan selama perjalanan. Selain itu, proyek ini menjadi kesempatan untuk menerapkan kemampuan pengembangan frontend dan backend dalam sebuah aplikasi yang memiliki kebutuhan pengelolaan data secara nyata, sekaligus melatih kemampuan bekerja sama dalam membagi tugas dan mengintegrasikan fitur yang dikembangkan oleh masing-masing anggota tim.",
+    projects_Pembukuan_desc:
+      "Aplikasi pembukuan perjalanan truk berbasis web yang memungkinkan pengguna memilih truk, mencatat perjalanan, dan mengelola rincian pengeluaran. Dilengkapi fitur pengelolaan data admin serta pencarian dan penyaringan riwayat pembukuan.",
     projects_almost_won_durasi: "2 minggu",
     projects_almost_won_peran: "Solo developer",
     projects_almost_won_alasan:
@@ -272,6 +278,12 @@ const translations = {
     certificate_title: "Certificates",
     projects_title: "Projects",
     projects_filter_live_demo: "Live Demo only",
+    projects_Pembukuan_durasi: "1 month, 2 weeks",
+    projects_Pembukuan_peran: "Frontend & Backend Developer (Team of 2)",
+    projects_Pembukuan_alasan:
+      "This project was developed collaboratively with one teammate to improve our web development skills, particularly in implementing CRUD operations, database management, and building an integrated application system. The idea came from the need for a more organized way to record and manage expenses incurred during truck drivers' trips. We wanted to create a system that would allow users to document various expenses in detail, ranging from operational costs to additional travel expenses. Through this project, I aimed to gain practical experience in developing both frontend and backend features while working with real-world data management requirements. It also provided an opportunity to strengthen my teamwork skills through task distribution, collaboration, and integrating features developed by each team member.",
+    projects_Pembukuan_desc:
+      "A web-based truck trip bookkeeping application that allows users to select trucks, record trips, and manage detailed expenses. It features admin data management, searchable bookkeeping history, and filtering capabilities.",
     projects_almost_won_durasi: "2 weeks",
     projects_almost_won_peran: "Solo developer",
     projects_almost_won_alasan:
@@ -367,6 +379,12 @@ const translations = {
     certificate_title: "証書",
     projects_title: "プロジェクト",
     projects_filter_live_demo: "Live Demo only",
+    projects_Pembukuan_durasi: "1ヶ月2週間",
+    projects_Pembukuan_peran: "フロントエンド・バックエンド開発者（2人チーム）",
+    projects_Pembukuan_alasan:
+      "このプロジェクトは、Webアプリケーション開発のスキルを向上させることを目的として、チームメンバー1人と共同で開発しました。特に、CRUD操作、データベース管理、そして各機能が連携するシステムの構築について実践的に学ぶことを目指しました。このプロジェクトのアイデアは、トラック運転手の運行中に発生するさまざまな経費を、より体系的かつ簡単に記録・管理できるようにしたいという考えから生まれました。運行にかかる基本的な費用から追加の支出まで、細かく記録できる仕組みを作ることで、経費の把握や管理を効率化することを目指しました。また、実際のデータ管理を伴うアプリケーションを開発することで、フロントエンドとバックエンドの開発スキルを実践的に活用するとともに、チーム内での役割分担や、それぞれが開発した機能を統合する経験を積むことも目的の一つでした。",
+    projects_Pembukuan_desc:
+      "トラックの運行経費を管理するWebアプリケーションです。ユーザーはトラックの選択、運行記録の作成、経費の詳細登録ができます。また、管理者向けのデータ管理機能や、帳簿履歴の検索・絞り込み機能も備えています。",
     projects_almost_won_durasi: "2週間",
     projects_almost_won_peran: "個人開発",
     projects_almost_won_alasan:
