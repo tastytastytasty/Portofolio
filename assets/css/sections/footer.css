@@ -1,0 +1,10 @@
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 30px;
+  color: var(--2nd-main-color);
+  background: var(--card-color);
+  line-height: 1.8rem;
+  margin-top: 3rem;
+}
+

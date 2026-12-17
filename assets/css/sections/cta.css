@@ -1,0 +1,16 @@
+/* CTA Section */
+.cta {
+  background: var(--card-color);
+  width: 100%;
+  padding: 150px 0;
+  text-align: center;
+  margin: 100px auto;
+}
+
+.cta h4 {
+  color: var(--text-color);
+  font-size: 1.6rem;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+

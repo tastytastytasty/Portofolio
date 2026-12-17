@@ -1,0 +1,79 @@
+.slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+  padding: 0;
+}
+
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 1rem;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text-color);
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.dot.active {
+  background: var(--main-color);
+  transform: scale(1.2);
+}
+
+.slider-arrows {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  z-index: 999;
+  margin-top: 1.5rem;
+}
+
+.slider-arrows button {
+  background: none;
+  border: 1px solid var(--main-color);
+  color: var(--text-color);
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 16px;
+  position: relative;
+  z-index: 999;
+  pointer-events: all;
+}
+
+.slider-arrows button:hover {
+  background: var(--main-color);
+}
+
+.slider-arrows-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.slider-arrows-modal button {
+  background: none;
+  border: 1px solid var(--main-color);
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 16px;
+  position: absolute;
+  z-index: 999;
+}
+
+.slider-arrows-modal button:hover {
+  background: var(--main-color);
+}
+

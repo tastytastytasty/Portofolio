@@ -1,0 +1,196 @@
+.modal-btn-group {
+  display: none;
+}
+
+#modal-prev {
+  left: 16px;
+}
+
+#modal-next {
+  right: 16px;
+}
+#modal-close {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: 1px solid var(--main-color);
+  color: #fff;
+  border-radius: 8px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 22px;
+  z-index: 10000;
+  line-height: 1;
+}
+#modal-close:hover {
+  background: var(--main-color);
+}
+#modal-info {
+  overflow-y: unset;
+  background: var(--card-color);
+  padding: 16px 20px;
+  border-radius: 0 0 8px 8px;
+}
+#modal-title {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  margin-bottom: 10px;
+}
+#modal-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+#modal-chips .chip,
+.row-chips .chip {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  color: var(--main-color);
+  background: none;
+}
+#modal-chips-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+}
+
+#modal-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+}
+
+#btn-modal-demo {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-color);
+  font-size: var(--p-font);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+#btn-modal-demo:hover {
+  background: var(--main-color);
+}
+
+#btn-modal-demo span,
+#btn-modal-demo i {
+  color: inherit;
+}
+
+#btn-selengkapnya {
+  width: 100%;
+  padding: 8px;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-color);
+  font-size: var(--p-font);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.2s;
+}
+
+#btn-selengkapnya:hover {
+  background: var(--main-color);
+}
+
+#btn-selengkapnya span,
+#btn-selengkapnya i {
+  color: inherit;
+}
+
+#btn-selengkapnya i {
+  transition: transform 0.3s;
+}
+
+#btn-selengkapnya.expanded i {
+  transform: rotate(180deg);
+}
+#modal-detail {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition:
+    max-height 0.4s ease,
+    opacity 0.3s ease;
+}
+#modal-detail.expanded {
+  max-height: 600px;
+  opacity: 1;
+}
+.modal-detail-section {
+  border-top: 1px solid var(--border-color);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.modal-detail-label {
+  font-size: 0.75rem;
+  color: var(--main-color);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+.modal-detail-section p:not(.modal-detail-label) {
+  font-size: var(--p-font);
+  color: var(--2nd-main-color);
+  line-height: 1.7;
+}
+#detail-stack .stack-group {
+  margin-bottom: 8px;
+}
+#detail-stack .stack-group-label {
+  font-size: 0.7rem;
+  color: var(--2nd-main-color);
+  margin-bottom: 4px;
+}
+#detail-stack .stack-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+#detail-stack .stack-chip {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  color: var(--main-color);
+  background: none;
+}
+.modal-meta-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.modal-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.modal-meta-item span:first-child {
+  font-size: var(--p-font);
+  color: var(--text-color);
+  font-weight: 500;
+}
+.modal-meta-item span:last-child {
+  font-size: 0.75rem;
+  color: var(--main-color);
+}

@@ -1,0 +1,67 @@
+/* Resume Section */
+.resume {
+  text-align: center;
+}
+
+.resume h3 {
+  color: var(--text-color);
+  font-size: 30px;
+  font-weight: 580;
+  margin: 0 0 30px;
+  letter-spacing: 6px;
+}
+
+.resume .center {
+  display: flex;
+  justify-content: center;
+}
+
+.resume-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, auto));
+  gap: 3rem;
+  margin-top: 4.4rem;
+}
+
+.box {
+  background: var(--card-color);
+  padding: 40px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.4s;
+  height: 100%;
+}
+
+.box h6 {
+  color: #6d6d6d;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.box h4 {
+  color: var(--text-color);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 25px;
+  margin-bottom: 13px;
+}
+
+.box p {
+  font-size: var(--p-font);
+  font-weight: 300;
+  margin-bottom: 1.2rem;
+  line-height: 1.8rem;
+  color: var(--2nd-main-color);
+}
+
+.box h5 {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--2nd-main-color);
+}
+
+.box:hover {
+  transform: translate(-15px);
+}
+

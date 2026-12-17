@@ -1,0 +1,35 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Kosugi Maru", sans-serif; /* anime font */
+  text-decoration: none;
+  list-style: none;
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+:root {
+  --bg-color: #121212;
+  --main-color: #1bc457;
+  --2nd-main-color: #ffffffcc;
+  --text-color: #fff;
+  --card-color: #1f1f1f;
+  --border-color: #1bc457;
+  --big-font: 5rem;
+  --h2-font: 1.9rem;
+  --p-font: 1rem;
+}
+
+body.light-mode {
+  --bg-color: #ebf3ed;
+  --2nd-main-color: #000000cc;
+  --text-color: #121212;
+  --card-color: #f4fff7;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
