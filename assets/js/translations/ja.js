@@ -35,6 +35,11 @@ export default {
     resume_experience_description:
       "PHP、CodeIgniter 3、MySQLを使用したWebベースの<i>eコマース</i>アプリケーションを開発しました。",
     resume_experience_institution: "PT Goldstep Teknologi Indonesia",
+    resume_education2_date: "2026年9月 - 現在",
+    resume_education2_title: "情報工学科 学生",
+    resume_education2_description:
+      "ソフトウェア開発、アルゴリズム、データ構造、データベースをより深く学んでいます。",
+    resume_education2_institution: "Universitas Teknologi Bandung",
     certificate_title: "証書",
     projects_title: "プロジェクト",
     projects_filter_live_demo: "Live Demo only",

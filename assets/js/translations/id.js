@@ -35,6 +35,11 @@ export default {
     resume_experience_description:
       "Mengembangkan aplikasi <i>e-commerce</i> berbasis web menggunakan PHP, CodeIgniter 3, dan MySQL.",
     resume_experience_institution: "PT Goldstep Teknologi Indonesia",
+    resume_education2_date: "September 2026 - Sekarang",
+    resume_education2_title: "Mahasiswa Teknik Informatika",
+    resume_education2_description:
+      "Mempelajari pengembangan perangkat lunak, algoritma, struktur data, dan basis data secara lebih mendalam.",
+    resume_education2_institution: "Universitas Teknologi Bandung",
     certificate_title: "Sertifikat",
     projects_title: "Projek",
     projects_filter_live_demo: "Live Demo saja",
